@@ -1,0 +1,15 @@
+{
+  "name": "yurong-school-phone",
+  "main": "phone-api.mjs",
+  "compatibility_date": "2026-12-09",
+  "vars": {
+    "ALLOWED_ORIGINS": "https://YOUR-GITHUB-USERNAME.github.io"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "yurong-phone",
+      "database_id": "REPLACE-WITH-D1-DATABASE-ID"
+    }
+  ]
+}
